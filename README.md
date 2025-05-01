@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Startup - Free Next.js Startup Website Template
 
 Startup free, open-source, and premium-quality startup website template for Next.js comes with everything you need to launch a startup, business, or SaaS website, including all essential sections, components, and pages.
@@ -63,3 +64,6 @@ If you like the template, please star this repository to inspire the team to cre
 ### Update Log
 **29 Jan 2025**
 - Upgraded to Next.js 15
+=======
+# BeTrend_web
+>>>>>>> dd3a98678d1efdf9cc294fdb1c193e3001c07a05
