@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import ThemeToggler from "./ThemeToggler";
 import menuData from "./menuData";
+import LanguageSwitcher from "../Common/LanguageSwitcher/LanguageSwitcher";
 
 const Header = () => {
   // Navbar toggle
@@ -56,21 +57,19 @@ const Header = () => {
                   sticky ? "py-5 lg:py-2" : "py-8"
                 } `}
               >
-                <Image
+                <img
                   src="/images/logo/logo.png"
                   alt="Your Logo"
                   width={140}
                   height={30}
                   className="w-full dark:hidden"
-                  priority
                 />
-                <Image
+                <img
                   src="/images/logo/logo-2.png"
                   alt="Your Logo"
                   width={140}
                   height={30}
                   className="hidden w-full dark:block"
-                  priority
                 />
               </Link>
             </div>
@@ -177,7 +176,8 @@ const Header = () => {
                     </Link>
                   </>
                 )}
-                <div>
+                <div className="flex items-center space-x-4">
+                  <LanguageSwitcher />
                   <ThemeToggler />
                 </div>
               </div>
