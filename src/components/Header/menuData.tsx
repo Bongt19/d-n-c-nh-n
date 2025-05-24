@@ -28,7 +28,8 @@ const menuData: Menu[] = [
   {
     id: 5,
     title: "Blog",
-    path: "/blog",
+    //path: "/blog",
+    path: "/404",
     newTab: false,
   },
   {

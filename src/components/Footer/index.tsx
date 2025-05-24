@@ -470,9 +470,9 @@ const Footer = () => {
           </svg>
         </div>
       </footer>
-      <p className="text-center text-base text-body-color dark:text-body-color-dark">
-        BeTrend AI Solution Co., Ltd
-      </p>
+      {/*<p className="text-center text-base text-body-color dark:text-body-color-dark">
+          BeTrend AI Solution Co., Ltd
+          </p> */}
     </>
   );
 };
