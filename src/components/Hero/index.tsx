@@ -12,10 +12,10 @@ const Hero = () => {
             <div className="w-full px-4">
               <div className="mx-auto max-w-[800px] text-center">
                 <h1 className="mb-5 text-3xl font-bold leading-tight text-black dark:text-white sm:text-4xl sm:leading-tight md:text-5xl md:leading-tight">
-                  Betrend: Giải Pháp Công Nghệ Thông Minh cho Doanh Nghiệp và Thành Phố Tương Lai
+                  BeTrend: Giải Pháp Công Nghệ Thông Minh cho Doanh Nghiệp và Thành Phố Tương Lai
                 </h1>
                 <p className="mb-12 text-base !leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg md:text-xl">
-                  Betrend là công ty AI tại Việt Nam, chuyên cung cấp giải pháp giám sát giao thông đa camera cho smart city và dịch vụ thiết kế website, tích hợp AI cho doanh nghiệp nhỏ.
+                  BeTrend là công ty AI tại Việt Nam, chuyên cung cấp giải pháp giám sát giao thông đa camera cho smart city và dịch vụ thiết kế Website, tích hợp AI cho doanh nghiệp vừa và nhỏ.
                 </p>
                 {/*
                 <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0">
