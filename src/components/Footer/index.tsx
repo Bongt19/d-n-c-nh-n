@@ -69,7 +69,7 @@ const Footer = () => {
                     />
                   </svg>
                   <span className="text-base text-body-color dark:text-body-color-dark">
-                    contact@betrend.com.vn
+                    info@betrend.com.vn
                   </span>
                 </div>
                 <div className="mb-4 flex items-center">
