@@ -1,6 +1,7 @@
 import { Feature } from "@/types/feature";
 
 const featuresData: Feature[] = [
+  /*
   {
     id: 1,
     icon: (
@@ -91,5 +92,6 @@ const featuresData: Feature[] = [
     paragraph:
       "Betrend là công ty AI tại Việt Nam, chuyên cung cấp giải pháp giám sát giao thông đa camera cho smart city và dịch vụ thiết kế website, tích hợp AI cho doanh nghiệp nhỏ.",
   },
+  */
 ];
 export default featuresData;
