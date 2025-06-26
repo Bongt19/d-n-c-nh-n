@@ -15,12 +15,10 @@ const ContactPage = () => {
             <div className="w-full px-4">
               <div className="mx-auto max-w-[800px] text-center">
                 <h1 className="mb-5 text-3xl font-bold !leading-tight text-black dark:text-white sm:text-4xl sm:!leading-tight md:text-5xl md:!leading-tight">
-                  Liên hệ với chúng tôi / Contact Us
+                  Liên hệ với chúng tôi
                 </h1>
                 <p className="mb-12 text-base !leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg md:text-xl">
                   Hãy để lại thông tin, chúng tôi sẽ liên hệ với bạn sớm nhất
-                  <br />
-                  Leave your information, we will contact you as soon as possible
                 </p>
               </div>
             </div>
@@ -38,11 +36,11 @@ const ContactPage = () => {
                           htmlFor="name"
                           className="mb-3 block text-sm font-medium text-dark dark:text-white"
                         >
-                          Họ và tên / Full Name
+                          Full Name
                         </label>
                         <input
                           type="text"
-                          placeholder="Nhập họ và tên / Enter your name"
+                          placeholder="Enter your name"
                           className="w-full rounded-md border border-transparent px-6 py-3 text-base text-body-color placeholder-body-color shadow-one outline-none focus:border-primary focus-visible:shadow-none dark:bg-[#242B51] dark:shadow-signUp"
                         />
                       </div>
@@ -53,7 +51,7 @@ const ContactPage = () => {
                           htmlFor="email"
                           className="mb-3 block text-sm font-medium text-dark dark:text-white"
                         >
-                          Email / Email Address
+                          Email Address
                         </label>
                         <input
                           type="email"
@@ -68,12 +66,12 @@ const ContactPage = () => {
                           htmlFor="message"
                           className="mb-3 block text-sm font-medium text-dark dark:text-white"
                         >
-                          Nội dung / Message
+                          Message
                         </label>
                         <textarea
                           name="message"
                           rows={5}
-                          placeholder="Nhập nội dung / Type your message"
+                          placeholder="Type your message"
                           className="w-full resize-none rounded-md border border-transparent px-6 py-3 text-base text-body-color placeholder-body-color shadow-one outline-none focus:border-primary focus-visible:shadow-none dark:bg-[#242B51] dark:shadow-signUp"
                         ></textarea>
                       </div>
@@ -92,7 +90,7 @@ const ContactPage = () => {
             <div className="w-full px-4 lg:w-5/12">
               <div className="mb-12 rounded-md bg-white px-8 py-11 shadow-three dark:bg-gray-dark sm:p-[55px] lg:mb-5">
                 <h2 className="mb-3 text-2xl font-bold text-black dark:text-white sm:text-3xl lg:text-2xl xl:text-3xl">
-                  Thông tin liên hệ / Contact Information
+                  Contact Information
                 </h2>
                 <div className="mb-8 flex w-full max-w-[370px]">
                   <div className="mr-6 flex h-[60px] w-full max-w-[60px] items-center justify-center overflow-hidden rounded bg-primary/5 text-primary sm:h-[70px] sm:max-w-[70px]">
@@ -100,7 +98,7 @@ const ContactPage = () => {
                   </div>
                   <div className="w-full">
                     <h4 className="mb-1 text-xl font-bold text-black dark:text-white">
-                      Địa chỉ / Address
+                      Address
                     </h4>
                     <p className="text-base text-body-color dark:text-body-color-dark">
                       138/36 Nguyen Xi Street, Ward 26, Binh Thanh District, HCMC
@@ -114,7 +112,7 @@ const ContactPage = () => {
                   </div>
                   <div className="w-full">
                     <h4 className="mb-1 text-xl font-bold text-black dark:text-white">
-                      Điện thoại / Phone
+                      Phone
                     </h4>
                     <p className="text-base text-body-color dark:text-body-color-dark">
                       0935 036 834
@@ -128,10 +126,10 @@ const ContactPage = () => {
                   </div>
                   <div className="w-full">
                     <h4 className="mb-1 text-xl font-bold text-black dark:text-white">
-                      Email / Email Address
+                      Email
                     </h4>
                     <p className="text-base text-body-color dark:text-body-color-dark">
-                      contact@betrend.com.vn
+                      info@betrend.com.vn
                     </p>
                   </div>
                 </div>
