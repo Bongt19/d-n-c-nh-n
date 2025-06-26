@@ -1,0 +1,40 @@
+betrend/
+├── public/
+│   ├── images/
+│   │   └── logo/
+│   │       ├── logo.png
+│   │       └── logo-2.png
+│   ├── robots.txt
+│   ├── sitemap.xml
+│   └── google[verification].html
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── components/
+│   │   ├── About/
+│   │   │   ├── AboutSectionOne.tsx
+│   │   │   └── AboutSectionTwo.tsx
+│   │   ├── Blog/
+│   │   │   └── index.tsx
+│   │   ├── Contact/
+│   │   │   └── index.tsx
+│   │   ├── Features/
+│   │   │   └── index.tsx
+│   │   ├── Footer/
+│   │   │   └── index.tsx
+│   │   ├── Header/
+│   │   │   ├── index.tsx
+│   │   │   ├── menuData.tsx
+│   │   │   └── ThemeToggler.tsx
+│   │   ├── Hero/
+│   │   │   └── index.tsx
+│   │   └── Video/
+│   │       └── index.tsx
+│   └── types/
+│       └── menu.ts
+├── .gitignore
+├── next.config.js
+├── package.json
+├── README.md
+└── tsconfig.json

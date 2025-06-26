@@ -15,9 +15,18 @@ const menuData: Menu[] = [
   },
   {
     id: 3,
-    title: "Services",
-    path: "/services",
+    title: "Solutions",    
+    path: "/solutions",    
     newTab: false,
+    submenu: [
+      {
+        id: 31,
+        title: "Giám sát Giao thông",
+        path: "/solutions/traffic",
+        newTab: false,
+      },
+      // Thêm các giải pháp khác sau này
+    ]
   },
   {
     id: 4,
