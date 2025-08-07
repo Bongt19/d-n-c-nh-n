@@ -24,35 +24,43 @@ const Solutions = () => {
             </div>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2">
+          <div className="mt-12 grid grid-cols-2 gap-8 md:grid-cols-2">
             {/* Traffic Solution Card */}
             <Link 
               href="/solutions/traffic"
               className="group rounded-lg bg-white p-8 shadow-md transition-all hover:shadow-lg dark:bg-gray-800"
             >
-              <div className="mb-6">
-                <svg className="h-12 w-12 text-primary" /* Add your icon SVG here */></svg>
+              <div>
+                <div className="mb-6">
+                  <svg className="h-12 w-12 text-primary" /* Add your icon SVG here */></svg>
+                </div>
+                <h3 className="mb-4 text-2xl font-bold text-black group-hover:text-primary dark:text-white">
+                  Giám sát Giao thông Thông minh
+                </h3>
+                <p className="text-body-color dark:text-body-color-dark">
+                  Giải pháp AI giám sát đa camera, phân tích luồng giao thông và phát hiện vi phạm tự động
+                </p>
               </div>
-              <h3 className="mb-4 text-2xl font-bold text-black group-hover:text-primary dark:text-white">
-                Giám sát Giao thông Thông minh
-              </h3>
-              <p className="text-body-color dark:text-body-color-dark">
-                Giải pháp AI giám sát đa camera, phân tích luồng giao thông và phát hiện vi phạm tự động
-              </p>
+              
             </Link>
 
-            {/* Future Solution Card - Security */}
-            <div className="rounded-lg bg-white/50 p-8 shadow-sm dark:bg-gray-800/50">
-              <div className="mb-6">
-                <svg className="h-12 w-12 text-gray-400" /* Add your icon SVG here */></svg>
+            {/* Future Solution Card - Smart City Management */}
+            <Link
+              href="/solutions/future/app/dash-board/"
+              className="group rounded-lg bg-white p-8 shadow-md transition-all hover:shadow-lg dark:bg-gray-800"
+            >
+              <div className="">
+                <div className="mb-6">
+                  <svg className="h-12 w-12 text-primary" /* Add your icon SVG here */></svg>
+                </div>
+                <h3 className="mb-4 text-2xl font-bold text-black group-hover:text-primary dark:text-white">
+                  Quản lý Đô thị Thông minh
+                </h3>
+                <p className="text-body-color dark:text-body-color-dark">
+                  Sắp ra mắt - Nền tảng số hoá hạ tầng đô thị, giám sát và cảnh báo thời gian thực
+                </p>
               </div>
-              <h3 className="mb-4 text-2xl font-bold text-gray-400">
-                An ninh Thông minh
-              </h3>
-              <p className="text-gray-400">
-                Sắp ra mắt - Giải pháp AI cho hệ thống camera an ninh và kiểm soát truy cập
-              </p>
-            </div>
+            </Link>
 
             {/* Future Solution Cards can be added here */}
           </div>

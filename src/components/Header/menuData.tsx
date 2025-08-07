@@ -47,6 +47,12 @@ const menuData: Menu[] = [
     path: "/contact",
     newTab: false,
   },
+  {
+    id: 8,
+    title: "Future",
+    path: "/future",
+    newTab: false,
+  },
   /*
   {
     id: 7,
