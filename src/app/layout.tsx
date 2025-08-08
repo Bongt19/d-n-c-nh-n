@@ -1,34 +1,29 @@
 "use client";
-
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
-import ScrollToTop from "@/components/ScrollToTop";
-import { Inter } from "next/font/google";
-import "node_modules/react-modal-video/css/modal-video.css";
-import "../styles/index.css";
-import { Metadata } from "next";
-import { Providers } from "./providers";
 import { usePathname } from "next/navigation";
+import { Inter } from "next/font/google";
+import { Providers } from "./providers";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import ScrollToTop from "@/components/ScrollToTop";
+import "../styles/index.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const hideLayout = pathname.startsWith("/solutions/future/app");
+
+  if (pathname.startsWith("/solutions/future/app")) {
+    return <>{children}</>;
+  }
 
   return (
-    <html suppressHydrationWarning lang="en">
-      <head />
+    <html lang="en">
       <body className={`bg-[#FCFCFC] dark:bg-black ${inter.className}`}>
         <Providers>
-          {!hideLayout && <Header />}
+          <Header />
           {children}
-          {!hideLayout && <Footer />}
-          {!hideLayout && <ScrollToTop />}
+          <Footer />
+          <ScrollToTop />
         </Providers>
       </body>
     </html>
